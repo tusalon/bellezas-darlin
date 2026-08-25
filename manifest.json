@@ -1,0 +1,22 @@
+{
+  "name": "Bellezas Darlin",
+  "short_name": "Bellezas",
+  "description": "Uñas y belleza - Tu espacio de cuidado personal",
+  "start_url": "/bellezas-darlin/",
+  "scope": "/bellezas-darlin/",
+  "display": "standalone",
+  "background_color": "#ec4899",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/bellezas-darlin/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/bellezas-darlin/icons/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
